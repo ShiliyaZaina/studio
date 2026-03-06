@@ -1,0 +1,47 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Learn Skills From Students Like You",
+      "imageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+      "imageHint": "education student"
+    },
+    {
+      "id": "learning",
+      "description": "Learning Illustration",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+      "imageHint": "students learning"
+    },
+    {
+      "id": "coding",
+      "description": "Coding Course",
+      "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+      "imageHint": "coding computer"
+    },
+    {
+      "id": "design",
+      "description": "Design Course",
+      "imageUrl": "https://images.unsplash.com/photo-1559028012-481c04fa702d",
+      "imageHint": "design graphic"
+    },
+    {
+      "id": "collaboration",
+      "description": "Students Collaboration",
+      "imageUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+      "imageHint": "students collaboration"
+    },
+    {
+      "id": "video",
+      "description": "Video Editing Course",
+      "imageUrl": "https://images.unsplash.com/photo-1492724441997-5dc865305da7",
+      "imageHint": "video editing"
+    },
+    {
+      "id": "marketing",
+      "description": "Marketing Course",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+      "imageHint": "marketing digital"
+    }
+  ]
+}
