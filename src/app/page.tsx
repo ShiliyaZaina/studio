@@ -93,12 +93,12 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Link href="/explore">
-                <Button size="lg" className="rounded-xl px-8 skillswap-gradient border-none text-primary-foreground shadow-lg hover:opacity-90">
+                <Button size="lg" className="rounded-xl px-8 skillswap-gradient border-none text-primary-foreground shadow-lg hover:opacity-90" suppressHydrationWarning>
                   Explore Courses
                 </Button>
               </Link>
               <Link href="/swap">
-                <Button size="lg" variant="outline" className="rounded-xl px-8 border-2 glass-panel hover:bg-white/40">
+                <Button size="lg" variant="outline" className="rounded-xl px-8 border-2 glass-panel hover:bg-white/40" suppressHydrationWarning>
                   Find Skill Swap
                 </Button>
               </Link>
@@ -114,7 +114,7 @@ export default function Home() {
             <h2 className="text-3xl font-headline font-bold">Browse Categories</h2>
             <p className="text-muted-foreground">Find what you want to learn from our diverse catalog.</p>
           </div>
-          <Button variant="link" className="text-primary font-semibold flex items-center gap-1">
+          <Button variant="link" className="text-primary font-semibold flex items-center gap-1" suppressHydrationWarning>
             View all categories <ArrowRight className="h-4 w-4" />
           </Button>
         </div>
@@ -144,7 +144,7 @@ export default function Home() {
             <p className="text-muted-foreground">Top-rated courses taught by talented students.</p>
           </div>
           <Link href="/explore">
-            <Button variant="outline" className="rounded-xl border-2">
+            <Button variant="outline" className="rounded-xl border-2" suppressHydrationWarning>
               View all
             </Button>
           </Link>
@@ -185,7 +185,7 @@ export default function Home() {
 
                   <div className="mt-auto pt-4 flex items-center justify-between">
                     <span className="text-xl font-bold">${course.price}</span>
-                    <Button size="sm" className="rounded-lg bg-secondary hover:bg-secondary/80 text-secondary-foreground shadow-sm">
+                    <Button size="sm" className="rounded-lg bg-secondary hover:bg-secondary/80 text-secondary-foreground shadow-sm" suppressHydrationWarning>
                       Enroll Now
                     </Button>
                   </div>
@@ -211,7 +211,7 @@ export default function Home() {
             </p>
             <div className="pt-4">
               <Link href="/swap">
-                <Button size="lg" className="bg-white text-primary-foreground hover:bg-gray-50 px-10 rounded-2xl font-bold shadow-xl">
+                <Button size="lg" className="bg-white text-primary-foreground hover:bg-gray-50 px-10 rounded-2xl font-bold shadow-xl" suppressHydrationWarning>
                   Try Skill Swap Now
                 </Button>
               </Link>
@@ -240,7 +240,7 @@ export default function Home() {
                   <Badge variant="outline">UI Design</Badge>
                 </div>
               </div>
-              <Button className="w-full rounded-xl bg-primary text-primary-foreground mt-4">Send Swap Request</Button>
+              <Button className="w-full rounded-xl bg-primary text-primary-foreground mt-4" suppressHydrationWarning>Send Swap Request</Button>
             </div>
           </div>
         </div>

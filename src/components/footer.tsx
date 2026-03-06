@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import { GraduationCap, Linkedin, Instagram, Twitter } from "lucide-react";
 
@@ -51,8 +50,12 @@ export function Footer() {
               type="email" 
               placeholder="Email address" 
               className="flex-grow rounded-lg border border-border px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-primary"
+              suppressHydrationWarning
             />
-            <button className="bg-primary text-primary-foreground px-4 py-2 rounded-lg text-sm font-medium hover:opacity-90 transition-opacity">
+            <button 
+              className="bg-primary text-primary-foreground px-4 py-2 rounded-lg text-sm font-medium hover:opacity-90 transition-opacity"
+              suppressHydrationWarning
+            >
               Join
             </button>
           </div>
