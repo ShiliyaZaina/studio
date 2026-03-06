@@ -1,6 +1,3 @@
-
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
@@ -18,7 +15,7 @@ export default function LoginPage() {
       <div className="flex-1 hidden md:flex relative bg-secondary overflow-hidden items-center justify-center p-12">
         <div className="absolute inset-0 z-0">
           <Image 
-            src={learningImg || ""} 
+            src={learningImg || null} 
             alt="Learning Illustration" 
             fill 
             className="object-cover opacity-20"

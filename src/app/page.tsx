@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
@@ -71,7 +70,7 @@ export default function Home() {
       <section className="relative h-[600px] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image 
-            src={heroImage || ""} 
+            src={heroImage || null} 
             alt="Hero background" 
             fill 
             className="object-cover brightness-[0.85]"
@@ -238,7 +237,7 @@ export default function Home() {
                 </div>
                 <div className="flex justify-between text-sm">
                   <span className="font-semibold">Wants to Learn:</span>
-                  <Badge variant="accent">UI Design</Badge>
+                  <Badge variant="outline">UI Design</Badge>
                 </div>
               </div>
               <Button className="w-full rounded-xl bg-primary text-primary-foreground mt-4">Send Swap Request</Button>
