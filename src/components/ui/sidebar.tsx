@@ -652,7 +652,7 @@ const SidebarMenuSkeleton = React.forwardRef<
 >(({ className, showIcon = false, ...props }, ref) => {
   // Random width between 50 to 90%.
   // Defer width calculation to useEffect to avoid hydration mismatch.
-  const [width, setWidth] = React.useState<string>("70%");
+  const [width, setWidth] = React.useState<string | null>(null);
 
   React.useEffect(() => {
     setWidth(`${Math.floor(Math.random() * 40) + 50}%`);
@@ -671,15 +671,13 @@ const SidebarMenuSkeleton = React.forwardRef<
           data-sidebar="menu-skeleton-icon"
         />
       )}
-      <Skeleton
-        className="h-4 flex-1 max-w-[--skeleton-width]"
-        data-sidebar="menu-skeleton-text"
-        style={
-          {
-            "--skeleton-width": width,
-          } as React.CSSProperties
-        }
-      />
+      {width && (
+        <Skeleton
+          className="h-4 flex-1"
+          data-sidebar="menu-skeleton-text"
+          style={{ width } as React.CSSProperties}
+        />
+      )}
     </div>
   )
 })
